@@ -20,6 +20,10 @@ backends:
  - backend:  "local"
    remote:   ""
    fastlist: false
+ - backend:  "baidudrive"
+   # Set root_folder to a test directory inside the application's directory.
+   remote:   "TestBaiduDrive:"
+   fastlist: false
  - backend:  "b2"
    remote:   "TestB2:"
    fastlist: true
