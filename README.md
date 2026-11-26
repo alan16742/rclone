@@ -178,6 +178,8 @@ These backends adapt or modify other storage providers
   identical
 - [Bisync](https://rclone.org/bisync/) (two way) to keep two directories in sync
   bidirectionally
+- [Ondemand](https://rclone.org/ondemand/) (experimental) on-demand
+  bidirectional sync with offline access
 - [Check](https://rclone.org/commands/rclone_check/) mode to check for file hash
   equality
 - Can sync to and from network, e.g. two different cloud accounts

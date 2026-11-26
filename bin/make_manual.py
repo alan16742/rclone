@@ -27,6 +27,7 @@ docs = [
     "flags.md",
     "docker.md",
     "bisync.md",
+    "ondemand.md",
     "release_signing.md",
 
     # Keep these alphabetical by full name

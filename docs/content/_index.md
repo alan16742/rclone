@@ -96,6 +96,7 @@ Rclone helps you:
 - [Copy](/commands/rclone_copy/) new or changed files to cloud storage
 - [Sync](/commands/rclone_sync/) (one way) to make a directory identical
 - [Bisync](/bisync/) (two way) to keep two directories in sync bidirectionally
+- [Ondemand](/ondemand/) (experimental) on-demand bidirectional sync with offline access
 - [Move](/commands/rclone_move/) files to cloud storage deleting the local after
   verification
 - [Check](/commands/rclone_check/) hashes and for missing/extra files
