@@ -38,6 +38,7 @@ docs = [
     "box.md",
     "cache.md",
     "chunker.md",
+    "chunkstore.md",
     "cloudinary.md",
     "sharefile.md",
     "crypt.md",
