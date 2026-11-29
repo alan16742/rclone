@@ -257,6 +257,7 @@ These backends adapt or modify other storage providers:
 {{< provider name="Archive: Read archive files" home="/archive/" config="/archive/" >}}
 {{< provider name="Cache: Cache remotes (DEPRECATED)" home="/cache/" config="/cache/" >}}
 {{< provider name="Chunker: Split large files" home="/chunker/" config="/chunker/" >}}
+{{< provider name="Chunkstore: Split metadata and chunked data storage overlay" home="/chunkstore/" config="/chunkstore/" >}}
 {{< provider name="Combine: Combine multiple remotes into a directory tree" home="/combine/" config="/combine/" >}}
 {{< provider name="Compress: Compress files" home="/compress/" config="/compress/" >}}
 {{< provider name="Crypt: Encrypt files" home="/crypt/" config="/crypt/" >}}

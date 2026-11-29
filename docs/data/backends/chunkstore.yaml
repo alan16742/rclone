@@ -1,0 +1,16 @@
+backend: chunkstore
+name: Chunkstore
+tier: Tier 4
+maintainers: None
+features_score: 7
+integration_tests: Passing
+data_integrity: None
+performance: High
+adoption: New
+docs: Full
+security: High
+virtual: true
+remote: 'TestChunkstoreLocal:'
+features: null
+hashes: null
+precision: null
